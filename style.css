@@ -1,0 +1,38 @@
+* {
+    background-color: bisque;
+
+    
+}
+
+h2,
+h1,
+p {
+
+    background-color: chocolate;
+    color: rgb(47, 255, 85);
+
+}
+
+.para > a > span{
+    background-color: lightyellow;
+
+    color: green;
+    font-size: 18px;
+    
+}
+
+#text {
+    background-color: darkblue;
+    color: white;
+    margin: 80px;
+
+}
+
+.list>li > a{
+    color: rgb(255, 0, 43);
+}
+
+.para > a > span {
+    
+    color: brown;
+}
